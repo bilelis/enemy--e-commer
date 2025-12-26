@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://enemy-cosmetics.tn/sitemap.xml
